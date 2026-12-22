@@ -9,7 +9,7 @@ Input: inorder = [-1], postorder = [-1]
 Output: [-1]
 
 Time Complexity: O(n)
-Space Complexity: O(h)
+Space Complexity: O(n)
 """
 
 # Definition for a binary tree node.
